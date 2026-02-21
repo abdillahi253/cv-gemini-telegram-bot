@@ -1,0 +1,4 @@
+python-dotenv
+docxtpl
+docx2pdf
+google-generativeai
